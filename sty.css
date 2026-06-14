@@ -1,0 +1,35 @@
+body{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 1280px;
+    margin:auto;
+    gap: 20px;
+   background-color:beige;
+}
+#main
+{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+.movie
+{
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 2px 5px 10px whitesmoke;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+     box-shadow: 5px 8px 10px rgb(22, 186, 85);
+     
+}
+h1{
+    color: rgb(255, 0, 0);
+}
+button{
+    padding: 2px;
+    padding-bottom: 2px;
+    border-radius: 20px;
+    color: brown;
+}
